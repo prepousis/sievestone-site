@@ -119,6 +119,7 @@ h4 {
 .content2columns { column-count: 2; column-gap: 4vw; }
 .content3columns { column-count: 3; column-gap: 2vw; column-width: 10vw; }
 .second-col { break-before: column; }
+.row-real-estate .col-break { break-before: column; }
 
 /* ---------- Menu ---------- */
 .mainmenu {
@@ -528,7 +529,7 @@ dialog#legal-dialog button.close {
     }
 
     .row-real-estate { background-size: 300vw; padding-bottom: 40vw; background-position-y: bottom; }
-    .second-col { break-before: auto; }
+    .second-col, .row-real-estate .col-break { break-before: auto; }
 
     .portfolio { max-width: unset; }
     .content-extended.portfolio { margin-top: 2vw; }
